@@ -1,6 +1,6 @@
-# geocat-wo
+# geocat.ch
 
-**geocat-wo** is the Swiss catalogue for geometadata in **eCH-0271**, based on **GeoNetwork**.
+**geocat** is the Swiss catalogue for geometadata in **eCH-0271**, based on **GeoNetwork**.
 
 ## What is this?
 This repository contains the components and configuration used to run the geocat-wo catalogue application.
@@ -9,7 +9,6 @@ This repository contains the components and configuration used to run the geocat
 - **Production:** [geocat](https://www.geocat.ch/geonetwork/srv/eng/catalog.search#/home)
 - **Test:** [geoct INT](https://geocat-int.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
 - **Dev:** [geocat DEV](https://geocat-dev.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
-
 
 ## Contributing / support
 For questions, support, or access requests, contact:
