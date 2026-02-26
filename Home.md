@@ -10,6 +10,9 @@ This repository contains the components and configuration used to run the geocat
 - **Test:** [geocat-int](https://geocat-int.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
 - **Development:** [geocat-dev](https://geocat-dev.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
 
+## Architecture
+<img alt="App architecture" src="https://github.com/user-attachments/assets/838eec91-b8d2-4dc3-8112-b062f855b5ee" />
+
 ## Contributing / support
 For questions, support, or access requests, contact:
 
