@@ -7,8 +7,8 @@ This repository contains the components and configuration used to run the geocat
 
 ## Environments
 - **Production:** [geocat](https://www.geocat.ch/geonetwork/srv/eng/catalog.search#/home)
-- **Test:** [geoct INT](https://geocat-int.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
-- **Dev:** [geocat DEV](https://geocat-dev.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
+- **Test:** [geocat-int](https://geocat-int.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
+- **Development:** [geocat-dev](https://geocat-dev.dev.bgdi.ch/geonetwork/srv/eng/catalog.search#/home)
 
 ## Contributing / support
 For questions, support, or access requests, contact:
@@ -16,5 +16,5 @@ For questions, support, or access requests, contact:
 - **geocat team** — **geocat@swisstopo.ch**
 
 ## Related links
-- swiss schema: [eCH-0271 v1.0.0](https://www.ech.ch/de/ech/ech-0271/1.0.0)
-- GeoNetwork: https://geonetwork-opensource.org/
+- Swiss schema for geometadata: [eCH-0271 v1.0.0](https://www.ech.ch/de/ech/ech-0271/1.0.0)
+- Documentation: [info.geocat](https://info.geocat.ch/)
